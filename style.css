@@ -1,0 +1,12 @@
+/*style.css*/
+hi{
+    color: #333;
+    transition: all 0.3s; /*diseno de animacion basico*/
+}
+
+h1：hover{
+    transform: scale(1.05);
+    transition: 0.3s;/*compatible con navegadores mas antiguos*/
+    text-shadow: 2px 2px 4px 
+    rgba(0, 0, 0, 0.3s);/*efecto de mejora al pasar el cursor*/
+}
